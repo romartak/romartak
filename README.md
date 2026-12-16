@@ -3,9 +3,9 @@
 <img src="banner.svg?v=4e522b28" width="100%" alt="romartak — doctor y programmer">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profiles/default/dark.svg?v=af75ea6b">
-  <source media="(prefers-color-scheme: light)" srcset="profiles/default/light.svg?v=c8050039">
-  <img alt="Perfil de romartak" src="profiles/default/dark.svg?v=af75ea6b" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profiles/default/dark.svg?v=4b6cb4e4">
+  <source media="(prefers-color-scheme: light)" srcset="profiles/default/light.svg?v=dfbe0e71">
+  <img alt="Perfil de romartak" src="profiles/default/dark.svg?v=4b6cb4e4" width="100%">
 </picture>
 
 <img src="terminal.svg?v=d5bf7d63" width="100%" alt="terminal de romartak">
